@@ -1,0 +1,7 @@
+step,methodological_stage,main_output,status
+01,Study area selection,Verified pilot locality boundary,Pending
+02,Historical flood event selection,Three event windows with pre/during/post dates,Pending
+03,Data mining and collection,Source inventory and availability check,Pending
+04,Satellite data analysis,Flood extent and agricultural/vegetation layers,Pending
+05,Spatial and statistical analysis,Agricultural flood exposure and locality summaries,Pending
+06,Validation and decision support,Validation register maps tables dashboard,Pending

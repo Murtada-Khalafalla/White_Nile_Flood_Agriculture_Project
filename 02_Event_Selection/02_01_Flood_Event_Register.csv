@@ -1,0 +1,4 @@
+event_id,season_year,pre_start,pre_end,during_start,during_end,post_start,post_end,reference_source,selection_status,notes
+EVT01,2019,,,,,,,,Pending,Check archive and references
+EVT02,,,,,,,,,Pending,Select based on Sentinel-1 and reference coverage
+EVT03,,,,,,,,,Pending,Select based on Sentinel-1 and reference coverage

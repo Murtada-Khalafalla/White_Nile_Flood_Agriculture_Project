@@ -1,0 +1,6 @@
+export_id,output_name,sensor_or_source,period,format,drive_folder,status
+EXP01,WhiteNile_Sentinel1_Flood_EVT01,Sentinel-1,To define,GeoTIFF,White_Nile_Project,Not started
+EXP02,WhiteNile_Sentinel2_Agriculture,Sentinel-2,To define,GeoTIFF,White_Nile_Project,Not started
+EXP03,WhiteNile_CHIRPS_Rainfall,CHIRPS,2019-2024,CSV/GeoTIFF,White_Nile_Project,Not started
+EXP04,WhiteNile_SRTM_DEM,SRTM,Static,GeoTIFF,White_Nile_Project,Not started
+EXP05,WhiteNile_JRC_PermanentWater,JRC GSW,Static,GeoTIFF,White_Nile_Project,Not started
